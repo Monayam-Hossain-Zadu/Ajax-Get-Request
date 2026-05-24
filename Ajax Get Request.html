@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <button onclick="getData()">Fetch Data</button>
+
+    <!-- <script>
+        function getData(){
+            var URL = 'https://crud.teamrabbil.com/api/v1/ReadProduct';
+            var requestOption = {method: 'GET'};
+
+            fetch(URL, requestOption)
+            .then(response => response.json())
+            .then(data => console.log(data))
+            .catch(error => console.log(error));
+        }
+    </script> -->
+    <script>
+        function getData(){
+            var URL = 'https://jsonplaceholder.typicode.com/posts';
+            var requestOption = {method: 'GET'};
+
+            fetch(URL, requestOption)
+            .then(response => response.json())
+            .then(data => console.log(data))
+            .catch(error => console.log(error));
+        }
+    </script>
+</body>
+</html>
